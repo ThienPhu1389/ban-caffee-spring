@@ -1,0 +1,4 @@
+package com.bancaffee.model;
+import jakarta.persistence.*; import java.time.LocalDateTime;
+@Entity @Table(name="inventoryrecord", schema="management")
+public class Inventoryrecord { @Id @Column(name="RecordsId", length=10) private String recordsId; @Column(name="AdmissionDate") private LocalDateTime admissionDate; @Column(name="InventoryId") private Integer inventoryId; @Column(name="TypeId") private Integer typeId; public String getRecordsId(){return recordsId;} public void setRecordsId(String recordsId){this.recordsId=recordsId;} public LocalDateTime getAdmissionDate(){return admissionDate;} public void setAdmissionDate(LocalDateTime admissionDate){this.admissionDate=admissionDate;} public Integer getInventoryId(){return inventoryId;} public void setInventoryId(Integer inventoryId){this.inventoryId=inventoryId;} public Integer getTypeId(){return typeId;} public void setTypeId(Integer typeId){this.typeId=typeId;} }
